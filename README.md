@@ -21,6 +21,8 @@
 <img width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg">
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/python-original.svg">
 
 </p>
 <br><br><br>
